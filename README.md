@@ -4,13 +4,14 @@
 The Gaming Room (the client) wants to make a web-based game (software design), Draw It or Lose It, but is currently only available on Android. They would like their game to be able to serve multiple platforms, and have their game environment set up to their standards. 
 Requirements: company would like their web-based game to be able to serve multiple platforms which could be Windows, macOS, iOS, etc. and we need to know what types of platforms they want to serve or all of them; includes if it’s playable with tablets, desktops, smartphones, etc. 
 In addition, The Game Room would like their game application to meet software requirements such as: 
+
 •	A game will have the ability to have one or more teams involved.
 •	Each team will have multiple players assigned to it.
 •	Game and team names must be unique to allow users to check whether a name is in use when choosing a team name.
 •	Only one instance of the game can exist in memory at any given time. This can be accomplished by creating unique identifiers for each instance of a game, team, or player.
 
 # What did you do particularly well in developing this documentation?
-I think I did well in developing this documentation and what concepts in to be include in software design. This keeps tabs on revision history if there need to be updated information, or taking out unnecessary descriptions. It was great to focus on importatnt information needed such as design constraints, domain model, evaluation of types of operating systems, and inputing recommendations we have to the client so they are informed on the explanantion on what is offered, explained, and being done.
+I think I did well in developing this documentation and what concepts need to be include in software design. This keeps tabs on revision history if there need to be updated information, or taking out unnecessary descriptions. It was great to focus on importatnt information needed such as design constraints, domain model, evaluation of types of operating systems, and inputing recommendations we have to the client so they are informed on the explanantion on what is offered, explained, and being done.
 
 # What about the process of working through a design document did you find helpful when developing the code?
 I found developing code helpful working through a desgin document due to knowing it is well organized and all the requirements needed are there; this ranges from the design constrain, reqirments, domain model, and type of operating platform to use. The domain model in the documentation using UML diagram helps layout what to code and how the software system interacts and relates to each other. 
